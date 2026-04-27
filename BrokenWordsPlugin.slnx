@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="BrokenWordsPlugin/BrokenWordsPlugin.csproj" />
+  <Project Path="BrokenWordTest/BrokenWordTest.csproj" />
+</Solution>
